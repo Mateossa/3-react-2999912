@@ -1,0 +1,40 @@
+@import url(tokens.css);
+
+/* Son roles de la interfaz */
+
+:root {
+
+    /* =======BRAND====== */
+
+    --color-brand: var(--color-primary-800);
+    --color-brand-hover: var(--color-primary-900);/* Generalmente es de un tonoi mas alto que el brand*/
+    --color-brand-soft: var(--color-primary-300);
+
+    /* ======BACKGROUND======= */
+
+    --color-background: var(--color-gray-100);  /* Fondo de toda la aplicación*/
+    --color-surface: var(--color-white);  /* Fondo de modales, cards, containers*/
+    --color-surface-muted: var(--color-gray-200); /*Zonas secundarias, con menos importancia*/
+
+    /* ======= TEXT =======  */
+
+    --color-text-primary: var(--color-gray-900);    /*Color principal de lectura, títulos, texto base del documento*/
+    --color-text-secundary: var(--color-gray-700);  /*Textos menos dominantes*/
+    --color-text-muted: var(--color-gray-500);  /*Texto deshabilitado por ejemplo*/
+    --color-text-inverse: var(--color-gray-50); /*Texto invertido*/
+
+    /* ======= BORDER =======*/
+
+    --color-border: var(--color-gray-200);  /*Borde principal de todos los componentes*/
+    --color-border-strong: var(--color-gray-400);   /*Bordes más fuertes*/
+
+    /* ======= STATE ======= */
+
+    --color-warning: var(--color-secundary-950);
+
+
+    /* ============================================= */
+    /**      YA NO DEPENDEMOS DE NOMBRES DE COLOR,   
+                DEPENDEMOS ES DE INTENCIÓN
+    /* ============================================= */
+}
