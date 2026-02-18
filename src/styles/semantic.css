@@ -1,36 +1,60 @@
-@import url(tokens.css);
+/* semantics.css representa roles globales de la interfaz, */
 
-/* Son roles de la interfaz */
+/*Si quieres cambiar el color del texto primario, hazlo únicamente AQUí en semantic: */
 
 :root {
 
     /* =======BRAND====== */
 
-    --color-brand: var(--color-primary-800);
-    --color-brand-hover: var(--color-primary-900);/* Generalmente es de un tonoi mas alto que el brand*/
-    --color-brand-soft: var(--color-primary-300);
+    --semantic-brand: var(--color-primary-800);
+    --semantic-brand-hover: var(--color-primary-900);/* Generalmente es de un tonoi mas alto que el brand*/
+    --semantic-brand-soft: var(--color-primary-300);
 
     /* ======BACKGROUND======= */
 
-    --color-background: var(--color-gray-100);  /* Fondo de toda la aplicación*/
-    --color-surface: var(--color-white);  /* Fondo de modales, cards, containers*/
-    --color-surface-muted: var(--color-gray-200); /*Zonas secundarias, con menos importancia*/
+    --semantic-background: var(--color-gray-100);  /* Fondo de toda la aplicación*/
+    --semantic-surface: var(--color-white);  /* Fondo de modales, cards, containers*/
+    --semantic-surface-muted: var(--color-gray-200); /*Zonas secundarias, con menos importancia*/
 
     /* ======= TEXT =======  */
 
-    --color-text-primary: var(--color-gray-900);    /*Color principal de lectura, títulos, texto base del documento*/
-    --color-text-secundary: var(--color-gray-700);  /*Textos menos dominantes*/
-    --color-text-muted: var(--color-gray-500);  /*Texto deshabilitado por ejemplo*/
-    --color-text-inverse: var(--color-gray-50); /*Texto invertido*/
+    --semantic-text-primary: var(--color-gray-900);    /*Color principal de lectura, títulos, texto base del documento*/
+    --semantic-text-secondary: var(--color-gray-700);  /*Textos menos dominantes*/
+    --semantic-text-muted: var(--color-gray-500);  /*Texto deshabilitado por ejemplo*/
+    --semantic-text-inverse: var(--color-gray-50); /*Texto invertido*/
 
     /* ======= BORDER =======*/
 
-    --color-border: var(--color-gray-200);  /*Borde principal de todos los componentes*/
-    --color-border-strong: var(--color-gray-400);   /*Bordes más fuertes*/
+    --semantic-border: var(--color-gray-200);  /*Borde principal de todos los componentes*/
+    --semantic-border-strong: var(--color-gray-400);   /*Bordes más fuertes*/
+
+    /* ======= FOCUS ====== */
+
+    --semantic-focus-ring: var(--color-primary-500);
+    --semantic-focus-border: var(--color-primary-700);
 
     /* ======= STATE ======= */
 
-    --color-warning: var(--color-secundary-950);
+    --semantic-success: var(--color-primary-950);
+    --semantic-warning: var(--color-tertiary-950);
+    --semantic-error: var(--secondary-950);
+
+    /* ======= TYPOGRAPHY =======*/
+
+    --semantic-font-size-display: var(--fs-xxl); /* Texto de alto impacto, texto protagonista, hero, números grandes*/
+    --semantic-font-size-h1: var(--fs-lg);
+    --semantic-font-size-h2: var(--fs-md);
+    --semantic-font-size-h3: var(--fs-sm);
+    --semantic-font-size-body: var(--fs-xs);
+    --semantic-font-size-small: var(--fs-xxs);
+    --semantic-font-size-caption: var(--fs-xxxs);    /* Caption es texto auxiliar muy pequeño.*/
+
+
+    /* ======= FONT WEIGHT ======= */
+
+    --semantic-font-weight-heading: var(--font-weight-bold);
+    --semantic-font-weight-body: var(--font-weight-regular);
+    --semantic-font-weight-label: var(--font-weight-regular);
 
 
     /* ============================================= */

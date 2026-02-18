@@ -10,7 +10,7 @@ export default function Input({label, type = "text", ...props}){
                 block
                 text-[8px]
                 mb-1
-                text-gray-600
+                text-text-secondary
                 "
           >
             {label}
@@ -47,14 +47,14 @@ export default function Input({label, type = "text", ...props}){
             h-12
             rounded-md
             border
-            border-gray-300
+            border-border
             px-4
-            text-base
+            text-body
 
             focus:outline-none
             focus:ring-1
-            focus:ring-blue-500
-            focus:border-blue-500
+            focus:ring-focus-ring
+            focus:border-focus-border
             "
             {...props}
           />
