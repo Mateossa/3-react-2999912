@@ -4,10 +4,12 @@
 
 :root {
 
+    /* ============== LIGHT THEME ============== */
+
     /* =======BRAND====== */
 
     --semantic-brand: var(--color-primary-800);
-    --semantic-brand-hover: var(--color-primary-900);/* Generalmente es de un tonoi mas alto que el brand*/
+    --semantic-brand-hover: var(--color-primary-900);/* Generalmente es de un tono mas alto que el brand*/
     --semantic-brand-soft: var(--color-primary-300);
 
     /* ======BACKGROUND======= */
@@ -25,8 +27,8 @@
 
     /* ======= BORDER =======*/
 
-    --semantic-border: var(--color-gray-200);  /*Borde principal de todos los componentes*/
-    --semantic-border-strong: var(--color-gray-400);   /*Bordes más fuertes*/
+    --semantic-border: var(--color-gray-400);  /*Borde principal de todos los componentes*/
+    --semantic-border-strong: var(--color-gray-700);   /*Bordes más fuertes*/
 
     /* ======= FOCUS ====== */
 
@@ -56,6 +58,7 @@
     --semantic-font-weight-body: var(--font-weight-regular);
     --semantic-font-weight-label: var(--font-weight-regular);
 
+    /* ============== DARK THEME ============== */
 
     /* ============================================= */
     /**      YA NO DEPENDEMOS DE NOMBRES DE COLOR,   

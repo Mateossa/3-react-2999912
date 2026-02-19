@@ -77,5 +77,6 @@
     --fs-xs: 1rem;  /* Base */
     --fs-xxs: 0.875rem; /* Extra extra pequeño */
     --fs-xxxs: 0.75rem; /* Mínimo */
+    --fs-xxxxs: 0.5rem; /* Mínimo */
 }
 
