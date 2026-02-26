@@ -1,7 +1,7 @@
 
 import UserForm from "@/features/users/components/UserForm"
 import DeleteCounter from "@/shared/components/DeleteCounter"
-
+import DeleteUseEffect from "@/shared/components/DeleteUseEffect"
 
 export default function App(){
   return (
@@ -14,8 +14,12 @@ export default function App(){
       </div>
 
       <DeleteCounter/>
-    </div> 
+
+      <DeleteUseEffect/>      
+    </div>    
     
   );  
 }
+
+
 

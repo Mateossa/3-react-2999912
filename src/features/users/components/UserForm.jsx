@@ -1,7 +1,17 @@
 import Input from "@/shared/components/Input";
 import Button from "@/shared/components/Button";
+import Select from "@/shared/components/Select";
+// import selectService from "@/feaures/users/services/selectService"
+import { useEffect, useState } from "react";
+import { getDocumentTypes } from "../services/selectService";
 
 export default function UserForm(){
+
+    const [documentTypes, setDocumentTypes] = useState([]);
+
+    useEffect(() => {
+        getDocumentTypes().then(setDocumentTypes);
+    },[]);
 
     // const handleNameChange = (e) => {
     //     console.log(`Nombre del usuario: ${e.target.value} `)
@@ -23,8 +33,38 @@ export default function UserForm(){
     return(
         <div>
             {/* Formulario para crear el usuario */}
-            <form className="flex flex-col gap-6" >
+            <form className="grid grid-cols-2 gap-6" >
 
+                <Input
+                    label="Nombre"
+                    placeholder="Ingrese su nombre"
+                    onChange={handleNameChange}
+                >
+                </Input>
+                <Input
+                    label="Nombre"
+                    placeholder="Ingrese su nombre"
+                    onChange={handleNameChange}
+                >
+                </Input>
+                <Input
+                    label="Nombre"
+                    placeholder="Ingrese su nombre"
+                    onChange={handleNameChange}
+                >
+                </Input>
+                <Input
+                    label="Nombre"
+                    placeholder="Ingrese su nombre"
+                    onChange={handleNameChange}
+                >
+                </Input>
+                <Input
+                    label="Nombre"
+                    placeholder="Ingrese su nombre"
+                    onChange={handleNameChange}
+                >
+                </Input>
                 <Input
                     label="Nombre"
                     placeholder="Ingrese su nombre"
@@ -38,6 +78,13 @@ export default function UserForm(){
                     onBlur={handleEmailBlur}
                 >
                 </Input>
+
+                <Select
+                    label="Tipos de documento"   
+                    name="documentType"
+                    options={documentTypes}                 
+                >
+                </Select>
 
                 {/* Actions */}
                 <div className="flex items-center justify-center gap-12">
